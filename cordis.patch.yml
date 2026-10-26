@@ -1,0 +1,11 @@
+# dsh-majsoul — 雀魂礼品码巡检：定时刮 bilibili，推到 QQ 私聊和群
+- insert:
+    - id: dsh-majsoul
+      name: 'dsh-majsoul'
+      config:
+        enabled: true
+        intervalMinutes: 10
+        startDelaySeconds: 90
+        privateOpenIds:
+          - '64532D871A10E466D163FD001524AD83'
+        groupOpenIds: []
