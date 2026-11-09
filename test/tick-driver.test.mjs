@@ -191,7 +191,7 @@ test('schedule 不在：留原生定时器、只 warn 一次，服务出现后�
   assert.equal(driver.mode(), 'interval');
   assert.deepEqual(drives, []);
   assert.equal(warns.length, 1);
-  assert.match(warns[0], /没有 schedule 服务/);
+  assert.match(warns[0], /schedule 服务尚未就绪/);
 
   driver.reconcile();
   assert.equal(warns.length, 1, '缺失只播报一次，不刷屏');
