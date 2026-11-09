@@ -4,6 +4,9 @@
   "description": "Majsoul (雀魂) gift-code watcher: poll bilibili for new codes and push them to QQ private chat and groups",
   "type": "module",
   "main": "lib/index.js",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
   "files": [
     "lib/**/*",
     "cordis.patch.yml",
