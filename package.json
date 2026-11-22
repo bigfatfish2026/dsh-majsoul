@@ -5,7 +5,9 @@
   "type": "module",
   "main": "lib/index.js",
   "scripts": {
-    "test": "node --test test/*.test.mjs"
+    "test": "npm run test:js && npm run test:py",
+    "test:js": "node --test test/*.test.mjs",
+    "test:py": "PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s test -p 'test_*.py'"
   },
   "files": [
     "lib/**/*",
