@@ -20,6 +20,10 @@
     "type": "git",
     "url": "git+https://github.com/bigfatfish2026/dsh-majsoul.git"
   },
+  "homepage": "https://github.com/bigfatfish2026/dsh-majsoul#readme",
+  "bugs": {
+    "url": "https://github.com/bigfatfish2026/dsh-majsoul/issues"
+  },
   "keywords": [
     "deepseek-harness",
     "dsh-plugin",
