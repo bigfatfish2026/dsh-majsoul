@@ -17,7 +17,7 @@ import tempfile
 import unittest
 from contextlib import redirect_stdout, redirect_stderr
 
-SCRIPT = "~/fatfish/majsoul_watch.py"
+SCRIPT = os.path.expanduser("~/fatfish/majsoul_watch.py")
 PYTHON = sys.executable
 NEW_CODE = "Z8Q2M6T4W"
 

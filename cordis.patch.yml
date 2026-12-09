@@ -7,5 +7,5 @@
         intervalMinutes: 10
         startDelaySeconds: 90
         privateOpenIds:
-          - '64532D871A10E466D163FD001524AD83'
+          - '0123456789ABCDEF0123456789ABCDEF'
         groupOpenIds: []

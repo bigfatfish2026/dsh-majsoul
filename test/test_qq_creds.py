@@ -17,7 +17,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-SCRIPT = "~/fatfish/majsoul_watch.py"
+SCRIPT = os.path.expanduser("~/fatfish/majsoul_watch.py")
 
 FAKE_APPID = "10000001"
 FAKE_SECRET = "fake-secret-for-test"

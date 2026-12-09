@@ -48,4 +48,4 @@ npm run test:py   # 只跑 python
 
 ## 注意
 
-`privateOpenIds` 里存的是本人的 c2c openid，属于个人标识；仓库保持 private。
+`privateOpenIds` 里存的是本人的 c2c openid，属于个人标识；仓库里留占位值，部署时按自己的 openid 覆盖。
